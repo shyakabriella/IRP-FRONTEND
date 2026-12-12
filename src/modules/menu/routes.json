@@ -1,0 +1,354 @@
+[
+  {
+    "path": "hotels/{hotel}/menu-workspace/outlets",
+    "methods": [
+      "GET"
+    ],
+    "action": "outlets",
+    "controller": "MenuWorkspaceController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menu-workspace/options",
+    "methods": [
+      "GET"
+    ],
+    "action": "options",
+    "controller": "MenuWorkspaceController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menu-workspace/stations",
+    "methods": [
+      "GET"
+    ],
+    "action": "stations",
+    "controller": "MenuWorkspaceController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menu-workspace/statistics",
+    "methods": [
+      "GET"
+    ],
+    "action": "statistics",
+    "controller": "MenuWorkspaceController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus",
+    "methods": [
+      "GET"
+    ],
+    "action": "index",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus",
+    "methods": [
+      "POST"
+    ],
+    "action": "store",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}",
+    "methods": [
+      "GET"
+    ],
+    "action": "show",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "update",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "archive",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/categories",
+    "methods": [
+      "GET"
+    ],
+    "action": "categories",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/categories",
+    "methods": [
+      "POST"
+    ],
+    "action": "storeCategory",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/categories/{category}",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "updateCategory",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/categories/{category}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "archiveCategory",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items",
+    "methods": [
+      "GET"
+    ],
+    "action": "items",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items",
+    "methods": [
+      "POST"
+    ],
+    "action": "storeItem",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}",
+    "methods": [
+      "GET"
+    ],
+    "action": "showItem",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "updateItem",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "archiveItem",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/availability",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "availability",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/images",
+    "methods": [
+      "GET"
+    ],
+    "action": "images",
+    "controller": "MenuContentController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/images",
+    "methods": [
+      "POST"
+    ],
+    "action": "upload",
+    "controller": "MenuContentController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/images/{image}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "remove",
+    "controller": "MenuContentController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/images/{image}/preview",
+    "methods": [
+      "GET"
+    ],
+    "action": "preview",
+    "controller": "MenuContentController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/images/{image}/primary",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "primary",
+    "controller": "MenuContentController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/modifier-groups/{group}",
+    "methods": [
+      "PUT"
+    ],
+    "action": "attachGroup",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/modifier-groups/{group}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "detachGroup",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/price",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "price",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/price-history",
+    "methods": [
+      "GET"
+    ],
+    "action": "priceHistory",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/variants",
+    "methods": [
+      "GET"
+    ],
+    "action": "variants",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/variants",
+    "methods": [
+      "POST"
+    ],
+    "action": "storeVariant",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/variants/{variant}",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "updateVariant",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/variants/{variant}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "archiveVariant",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/items/{item}/variants/{variant}/price",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "variantPrice",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups",
+    "methods": [
+      "GET"
+    ],
+    "action": "groups",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups",
+    "methods": [
+      "POST"
+    ],
+    "action": "storeGroup",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups/{group}",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "updateGroup",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups/{group}/modifiers",
+    "methods": [
+      "POST"
+    ],
+    "action": "storeModifier",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups/{group}/modifiers/{modifier}",
+    "methods": [
+      "DELETE"
+    ],
+    "action": "archiveModifier",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups/{group}/modifiers/{modifier}",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "updateModifier",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/modifier-groups/{group}/modifiers/{modifier}/price",
+    "methods": [
+      "PATCH"
+    ],
+    "action": "modifierPrice",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/option-price-history",
+    "methods": [
+      "GET"
+    ],
+    "action": "priceHistory",
+    "controller": "MenuOptionController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/publish",
+    "methods": [
+      "POST"
+    ],
+    "action": "publish",
+    "controller": "MenuManagementController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/translations/{type}/{record}",
+    "methods": [
+      "PUT"
+    ],
+    "action": "translate",
+    "controller": "MenuContentController"
+  },
+  {
+    "path": "hotels/{hotel}/outlets/{outlet}/menus/{menu}/unpublish",
+    "methods": [
+      "POST"
+    ],
+    "action": "unpublish",
+    "controller": "MenuManagementController"
+  }
+]
