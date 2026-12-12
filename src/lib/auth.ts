@@ -7,6 +7,28 @@ import { redirect } from "next/navigation";
 import { backendRequest, getSessionToken } from "@/lib/server-api";
 import { module01Flags, type AuthUser, type Module01Capabilities } from "@/types/auth";
 
+
+function readBusinessWorkspace(value: unknown) {
+  if (!value || typeof value !== "object") return undefined;
+
+  const workspace = (value as Record<string, unknown>).workspace;
+
+  if (!workspace || typeof workspace !== "object") return undefined;
+
+  const data = workspace as Record<string, unknown>;
+
+  if (
+    !["platform", "business", "restricted"].includes(String(data.type)) ||
+    typeof data.requires_onboarding !== "boolean" ||
+    typeof data.requires_password_change !== "boolean" ||
+    typeof data.next_action !== "string" ||
+    !Array.isArray(data.businesses) ||
+    !Array.isArray(data.pending_businesses)
+  ) return undefined;
+
+  return data as unknown as import("@/types/business").BusinessWorkspace;
+}
+
 export function readUser(value: unknown): AuthUser | null {
   if (!value || typeof value !== "object") return null;
   const { id, name, email, status, must_change_password } = value as Record<string, unknown>;
@@ -16,7 +38,7 @@ export function readUser(value: unknown): AuthUser | null {
   const module01 = Object.fromEntries(module01Flags.map((flag) => [
     flag, capabilities?.[flag] === true,
   ])) as Module01Capabilities;
-  return { id, name, email, status, must_change_password, capabilities: { module01 } };
+  return { id, name, email, status, must_change_password, capabilities: { module01 }, workspace: readBusinessWorkspace(value) };
 }
 
 export async function verifySession(token?: string) {

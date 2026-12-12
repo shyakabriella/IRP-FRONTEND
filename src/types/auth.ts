@@ -1,4 +1,7 @@
+import type { BusinessWorkspace } from "@/types/business";
+
 export interface AuthUser {
+  workspace?: BusinessWorkspace;
   id: number;
   capabilities: { module01: Module01Capabilities };
   name: string;

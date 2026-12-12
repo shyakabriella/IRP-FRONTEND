@@ -1,3 +1,4 @@
+import { businessNavigationPages } from "@/lib/business-navigation";
 import type { AuthUser } from "@/types/auth";
 
 export function workspacePages(user: AuthUser) {
@@ -14,5 +15,12 @@ export function workspacePages(user: AuthUser) {
   if (access.view_platform_roles) pages.push("/roles");
   if (access.view_platform_permissions) pages.push("/permissions");
   if (access.view_service_requests) pages.push("/service-requests");
-  return pages;
+  if (
+    user.workspace?.type === "platform" &&
+    access.create_organizations
+  ) {
+    pages.push("/businesses");
+  }
+
+  return businessNavigationPages(user, pages);
 }

@@ -27,7 +27,7 @@ import {
 } from "lucide-react";
 
 export const navigation = [
-  {
+{
     label: "Overview",
     items: [
       {
@@ -38,10 +38,18 @@ export const navigation = [
     ],
   },
   {
+    label: "Business management",
+    items: [
+      { label: "Businesses", href: "/businesses", icon: Building2 },
+      { label: "Business Profile", href: "/business-profile", icon: Settings },
+    ],
+  },
+
+  {
     label: "Administration",
     items: [
       { label: "Organizations", href: "/organizations", icon: Network },
-      { label: "Hotels", href: "/hotels", icon: Building2 },
+      { label: "Locations / Branches", href: "/hotels", icon: Building2 },
       { label: "Users & Access", href: "/users", icon: Users },
       { label: "Employees", href: "/employees", icon: Users },
       {
@@ -58,7 +66,7 @@ export const navigation = [
     ],
   },
   {
-    label: "Restaurant setup",
+    label: "Business setup",
     items: [
       { label: "Outlets", href: "/outlets", icon: Store },
       { label: "Tables", href: "/tables", icon: Armchair },

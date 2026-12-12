@@ -11,7 +11,7 @@ export function proxy(request: NextRequest) {
   });
 
   // These routes verify the live session inside their own Suspense boundaries.
-  if (["/dashboard", "/account-security", "/organizations", "/hotels", "/users", "/departments", "/outlets", "/tables", "/qr-codes", "/customer-sessions", "/menu", "/service-requests", "/roles", "/permissions", "/settings", "/change-password"].includes(path)) {
+  if (["/businesses", "/business-profile", "/business-onboarding", "/dashboard", "/account-security", "/organizations", "/hotels", "/users", "/departments", "/outlets", "/tables", "/qr-codes", "/customer-sessions", "/menu", "/service-requests", "/roles", "/permissions", "/settings", "/change-password"].includes(path)) {
     return NextResponse.next({ headers: noStore });
   }
   return verifyLegacyRoute(request, token);
@@ -28,7 +28,7 @@ async function verifyLegacyRoute(request: NextRequest, token: string) {
 
 export const config = {
   matcher: [
-    "/dashboard/:path*", "/account-security/:path*", "/organizations/:path*", "/hotels/:path*", "/users/:path*", "/employees/:path*", "/departments/:path*",
+    "/businesses/:path*", "/business-profile/:path*", "/business-onboarding/:path*", "/dashboard/:path*", "/account-security/:path*", "/organizations/:path*", "/hotels/:path*", "/users/:path*", "/employees/:path*", "/departments/:path*",
     "/roles/:path*", "/permissions/:path*", "/outlets/:path*", "/tables/:path*",
     "/qr-codes/:path*", "/customer-sessions/:path*", "/menu/:path*", "/service-requests/:path*",
     "/waiter-assignment/:path*", "/orders/:path*", "/kitchen/:path*", "/bar/:path*",
